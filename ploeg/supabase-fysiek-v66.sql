@@ -1,0 +1,3 @@
+-- v66 (29/11/2026): fit_benchmark() = leeftijdsgenoten per test en geboortejaar (min. 5 spelers, laatste 18 maanden).
+-- test_link_info geeft ook de groep van een test.
+-- PSD-import: 4460 metingen van 153 spelers (Performance, 2024-2026) in fit_results, entered_by = 'PSD-import'.

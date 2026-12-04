@@ -1,0 +1,4 @@
+-- v68: een speler kan extra meespelen in een andere ploeg van de club (bv. postformatie)
+-- tabel player_teams(player_id, team_id); trainers en beheerders van die ploeg voegen toe of halen weg
+-- policy "extra spelers lezen" op players; rpc club_player_list() en player_other_teams(pid, hteam)
+-- Toegepast op 29/11/2026 via migratie v68_player_teams.

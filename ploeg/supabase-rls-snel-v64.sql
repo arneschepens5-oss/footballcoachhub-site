@@ -1,0 +1,4 @@
+-- v64 (toegepast op 28/11/2026): toegangsregels berekenen de ploegen één keer per query in plaats van per rij.
+-- Functies my_trainer_team_ids(), my_admin_team_ids(), my_club_team_ids() vervangen is_trainer(team_id), is_team_admin(team_id)
+-- en in_my_club(team_id) in de policies van events, attendance, players, goals, rsvp, parent_messages en team_trainers.
+-- Gecontroleerd: elke gebruiker ziet exact dezelfde rijen als voordien. Planning (985 trainingen) van 3 s naar 0,05 s.

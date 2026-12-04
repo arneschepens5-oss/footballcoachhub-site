@@ -1,0 +1,1251 @@
+{
+ "club": "OG Vorselaar",
+ "seizoen": "2026-2027",
+ "noodinfo": {
+  "bron": "Samenvatting van het document «Eerste Hulp Bij Ongevallen OG Vorselaar». Bij twijfel altijd 112.",
+  "eerst": [
+   {
+    "k": "S",
+    "t": "Safety",
+    "d": "Is het veilig, voor jou, het slachtoffer en de omstaanders? Verplaats een slachtoffer in een levensbedreigende toestand nooit."
+   },
+   {
+    "k": "S",
+    "t": "Stimulate",
+    "d": "Spreek luid aan en schud voorzichtig aan de schouders. Geen reactie? Dan is het slachtoffer bewusteloos."
+   },
+   {
+    "k": "S",
+    "t": "Shout",
+    "d": "Bel 112 of laat iemand bellen. Geef door: wie je bent, aantal slachtoffers, toestand, exacte locatie. Hang pas op als de noodcentrale het zegt. Laat iemand de hulpdiensten aan de ingang opwachten."
+   }
+  ],
+  "abc": [
+   {
+    "k": "A",
+    "t": "Airway",
+    "d": "Draai een bewusteloos slachtoffer op de rug, maak de hals vrij, kantel het hoofd en lift de kin."
+   },
+   {
+    "k": "B",
+    "t": "Breathing",
+    "d": "Kijk, luister en voel 10 seconden. Geen of abnormale ademhaling (gasping)? Start meteen met reanimeren."
+   },
+   {
+    "k": "C",
+    "t": "Circulation",
+    "d": "Beslis op basis van de ademhaling, niet op het voelen van een hartslag."
+   }
+  ],
+  "reanimatie": [
+   "Controleer bewustzijn en ademhaling.",
+   "Bel 112 en laat iemand een AED halen.",
+   "Start meteen: 30 borstcompressies in het midden van de borst, 100–120 per minuut, 5–6 cm diep.",
+   "Twee beademingen, enkel als je dat geleerd hebt.",
+   "Zet de AED aan zodra hij er is en volg de instructies. Ook voor kinderen. Raak het slachtoffer niet aan tijdens analyse of schok.",
+   "Ga door tot de hulpdiensten er zijn of het slachtoffer reageert."
+  ],
+  "zijligging": [
+   "Kniel naast het slachtoffer, benen gestrekt.",
+   "Leg de arm het dichtst bij jou in een rechte hoek, handpalm omhoog.",
+   "Breng de andere arm over de borst, hand tegen de wang aan jouw kant.",
+   "Buig het verste been op aan de knie en trek het naar je toe tot het slachtoffer op de zij ligt.",
+   "Hoofd lichtjes achterover zodat de luchtweg vrij blijft. Blijf ademhaling controleren."
+  ],
+  "plaatsen": [
+   [
+    "AED",
+    "Sporthal en aan de kantine"
+   ],
+   [
+    "IJs",
+    "Medische ruimte"
+   ],
+   [
+    "Materiaal",
+    "Vul het aan na gebruik"
+   ]
+  ],
+  "letsels": [
+   {
+    "id": "l4",
+    "titel": "Blaren",
+    "tekens": [
+     "Een met vocht gevulde bult op de huid (helder vocht of soms bloederig).",
+     "Rode, geïrriteerde huid rondom de blaar.",
+     "Pijn of branderig gevoel, vooral bij druk of beweging.",
+     "Soms jeuk of tintelingen voordat de blaar zichtbaar wordt."
+    ],
+    "stappen": [
+     {
+      "t": "Laat de blaar in zijn geheel.",
+      "n": [
+       "Het vocht beschermt de huid eronder en helpt genezen.",
+       "Prik alleen door bij ernstige pijn of als hij op een onhandige plek zit (en dan steriel doen)."
+      ]
+     },
+     {
+      "t": "Dek de blaar af",
+      "n": [
+       "Gebruik een blarenpleister of zacht verband om wrijving te verminderen."
+      ]
+     },
+     {
+      "t": "Houd de plek schoon",
+      "n": [
+       "Was voorzichtig met lauw water en milde zeep."
+      ]
+     },
+     {
+      "t": "Indien de blaar toch open is",
+      "n": [
+       "Behandel deze dan als een open wonde."
+      ]
+     },
+     {
+      "t": "Let op infectie",
+      "n": [
+       "Roodheid, zwelling, pus of toenemende pijn, kan wijzen op een infectie en is een consult bij een arts noodzakelijk."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l5",
+    "titel": "Bloedneus",
+    "tekens": [
+     "Bloed uit één of beide neusgaten (meestal één kant).",
+     "Soms bloed in de keel als het naar achter loopt.",
+     "Metaalsmaak in de mond."
+    ],
+    "stappen": [
+     {
+      "t": "Doe indien mogelijk handschoenen aan",
+      "n": [
+       "Belangrijk in kader van hygiene en veiligheid"
+      ]
+     },
+     {
+      "t": "Laat het slachtoffer rustig zitten",
+      "n": [
+       "Niet gaan liggen, want dan loopt het bloed naar de keel."
+      ]
+     },
+     {
+      "t": "Buig het hoofd iets naar voren",
+      "n": [
+       "Zo voorkom je dat bloed in de keel terechtkomt."
+      ]
+     },
+     {
+      "t": "Snuit eerst de neus voor afduwen",
+      "n": [
+       "Zo worden alle mogelijk aanwezige bloedklonters verwijderd"
+      ]
+     },
+     {
+      "t": "Knijp het zachte deel van de neus dicht",
+      "n": [
+       "Ongeveer 15-20 minuten onafgebroken, door de mond ademen."
+      ]
+     },
+     {
+      "t": "Koel de neus",
+      "n": [
+       "Leg eventueel een koud washandje of ijszak op de neusbrug of nek om bloedvaatjes samen te laten trekken."
+      ]
+     },
+     {
+      "t": "Na het bloeden",
+      "n": [
+       "Niet peuteren of hard snuiten, want dan kan het opnieuw beginnen."
+      ]
+     },
+     {
+      "t": "Breng het slachtoffer naar de huisarts of dichtstbijzijnde spoedgevallen",
+      "n": [
+       "Wanneer het bloeden niet stopt na 20 min.",
+       "Klachten van zwakte of duizeligheid.",
+       "Zeer frequent terugkerende bloedneuzen."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l6",
+    "titel": "Breuken en luxaties (ontwrichtingen)",
+    "tekens": [
+     "Hevige pijn aan het betreffende lidmaat",
+     "Mogelijke zwelling en blauwkleuring op korte termijn",
+     "Mogelijke standafwijking van het betreffende lidmaat",
+     "Kan het lidmaat amper bewegen",
+     "Soms gevoel van voosheid of tintelingen"
+    ],
+    "stappen": [
+     {
+      "t": "Belangrijk: bij zowel breuken als ontwrichtingen nooit zelf proberen te “zetten”. Dit kan schade aan",
+      "n": [
+       "zenuwen, bloedvaten en spieren veroorzaken."
+      ]
+     },
+     {
+      "t": "Laat het lichaamsdeel rusten en immobiliseer (met een mitella, spalk of iets stevigs).",
+      "n": [
+       "Kan de pijn mogelijks reduceren en verdere beschadiging beperken"
+      ]
+     },
+     {
+      "t": "Koelen met ijs of koud water om zwelling te beperken.",
+      "n": [
+       "Het reduceren van zwelling zorgt voor minder pijn"
+      ]
+     },
+     {
+      "t": "Niet belasten (niet op lopen bij beenblessure).",
+      "n": [
+       "Gebruik een brancard of hef het slachtoffer op zodat deze niet moet steunen."
+      ]
+     },
+     {
+      "t": "Controleer doorbloeding en gevoel",
+      "n": [
+       "Test dit aan het uiteinde van de mogelijke breuk. Kleurt bv de voet nog roze aan en voelt deze nog warm aan?"
+      ]
+     },
+     {
+      "t": "Bel noodcentrale 112 bij ernstige standafwijking, veel pijn, bleek/ koud lichaamsdeel of vermoeden",
+      "n": [
+       "van ernstige breuk",
+       "Gespecialiseerde hulp kan ter plaatste belangrijke handelingen snel stellen"
+      ]
+     },
+     {
+      "t": "Geef het slachtoffer geen eten of drinken",
+      "n": [
+       "Belangrijk in kader van een operatieve ingreep of wanneer het slachtoffer onder narcose zou moeten."
+      ]
+     },
+     {
+      "t": "Probeer nooit zelf de breuk te “zetten”!",
+      "n": [
+       "Dit kan mogelijks schade aan zenuwen, bloedvaten of spieren verzoorzaken."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l7",
+    "titel": "Epilepsie",
+    "tekens": [
+     "Tonisch-clonisch (voorheen “grand mal”): bewustzijnsverlies, verstijven (tonisch) en daarna schokken",
+     "Absences: korte afwezigheid (paar seconden), starende blik, geen reactie.",
+     "Myoclonieën: korte spierschokjes.",
+     "Kan bewustzijn behouden (lichte spierschokken, vreemde gewaarwordingen, tintelingen, geur- of",
+     "Kan overgaan in bewustzijnsverlies en automatische bewegingen (smakken, friemelen).",
+     "Na de aanval kan er bloed in de mond (omwille van tongbeet) en urineverlies zijn."
+    ],
+    "stappen": [
+     {
+      "t": "Blijf rustig en bescherm de persoon tegen letsel",
+      "n": [
+       "Maak plaats en leg voorwerpen waaraan het slachtoffer zich kan kwetsen weg."
+      ]
+     },
+     {
+      "t": "Niet tegenhouden of in de mond stoppen.",
+      "n": [
+       "Je kan hierdoor het slachtoffer of jezelf kwetsen."
+      ]
+     },
+     {
+      "t": "Op de zij leggen zodra de schokken stoppen, om de ademweg vrij te houden.",
+      "n": [
+       "Gebruik hierbij de stabiele veiligheidshouding"
+      ]
+     },
+     {
+      "t": "Tijd bijhouden.",
+      "n": [
+       "Belangrijk om de duur en de frequentie van de aanvallen te weten."
+      ]
+     },
+     {
+      "t": "Bel de noodcentrale 112 als:",
+      "n": [
+       "Aanval > 5 minuten duurt.",
+       "Aanval direct opnieuw begint.",
+       "Persoon gewond raakt of niet bijkomt."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l8",
+    "titel": "Flauwvallen",
+    "tekens": [
+     "Licht in het hoofd of duizelig",
+     "Wazig zien of zwart voor de ogen",
+     "Oorsuizen",
+     "Zweten, bleekheid, misselijkheid",
+     "Kort bewustzijnsverlies (meestal minder dan 1 minuut), slap vallen, snel herstel"
+    ],
+    "stappen": [
+     {
+      "t": "Voel je het slachtoffer het aankomen?",
+      "n": [
+       "Laat de persoon zitten of liggen met de benen omhoog."
+      ]
+     },
+     {
+      "t": "Als iemand flauwvalt",
+      "n": [
+       "Leg de persoon op de rug, benen omhoog (30–45°).",
+       "Maak strakke kleding los en zorg voor frisse lucht."
+      ]
+     },
+     {
+      "t": "Na het bijkomen",
+      "n": [
+       "Laat rustig zitten of liggen tot volledig hersteld. Geef water en vermijd plots opstaan."
+      ]
+     },
+     {
+      "t": "Bel 112 als",
+      "n": [
+       "Het bewustzijnsverlies langer dan 1 minuut duurt of de persoon niet goed bijkomt.",
+       "Er hartkloppingen, pijn op de borst, kortademigheid of een verwonding door de val zijn.",
+       "Het flauwvallen zonder aanleiding of tijdens inspanning gebeurt."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l9",
+    "titel": "Hersenschudding",
+    "tekens": [],
+    "stappen": [
+     {
+      "t": "Kortdurend bewustzijnsverlies (hoeft niet altijd).",
+      "n": [
+       "Verwardheid, niet meer weten wat er net gebeurde.",
+       "Geheugenverlies rondom het moment van het ongeluk."
+      ]
+     },
+     {
+      "t": "Hoofdpijn.",
+      "n": [
+       "Misselijkheid en/of braken.",
+       "Duizeligheid, evenwichtsproblemen.",
+       "Wazig of dubbel zien.",
+       "Overgevoelig voor licht en geluid.",
+       "Vermoeidheid of sufheid."
+      ]
+     },
+     {
+      "t": "Rust",
+      "n": [
+       "De eerste 24 uur rustig aan doen, sporten dient gestaakt te worden",
+       "Probeer licht-, geluidprikkels te vermijden."
+      ]
+     },
+     {
+      "t": "Medische controle",
+      "n": [
+       "Altijd laten beoordelen door huisarts bij dichtstbijzijnde spoedgevallen bij bewustzijnsverlies, geheugenverlies, of bovenstaande waarschuwingssignalen."
+      ]
+     },
+     {
+      "t": "Pijnstilling",
+      "n": [
+       "Paracetamol mag; geen ibuprofen of aspirine direct na hoofdletsel (bloedingsrisico)."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l10",
+    "titel": "Hyperventilatie",
+    "tekens": [
+     "Snelle, diepe ademhaling of juist gevoel van geen lucht krijgen.",
+     "Tintelingen of prikkelingen in vingers, tenen, mond.",
+     "Duizeligheid, licht in het hoofd.",
+     "Hartkloppingen.",
+     "Spiertrillingen of krampen (soms “klauwstand” van handen).",
+     "Angst of paniekgevoelens.",
+     "Gevoel van onwerkelijkheid (“alsof je buiten jezelf staat”)."
+    ],
+    "stappen": [
+     {
+      "t": "Blijf kalm en stel gerust",
+      "n": [
+       "Leg uit dat hyperventilatie op zich niet gevaarlijk is, maar vervelend aanvoelt."
+      ]
+     },
+     {
+      "t": "Ademhaling vertragen",
+      "n": [
+       "Rustig inademen door de neus (4 seconden).",
+       "Kort vasthouden (1–2 seconden).",
+       "Langzaam uitademen door de mond (6–8 seconden).",
+       "Eventueel tellen of ademhaling begeleiden."
+      ]
+     },
+     {
+      "t": "Zithouding",
+      "n": [
+       "Rechtop zitten of licht vooroverbuigen, schouders ontspannen."
+      ]
+     },
+     {
+      "t": "Maak eventueel gebruik van een zakje om in- en uit te ademen",
+      "n": [
+       "Zo wordt de balans van koolzuur en zuurstof in het bloed deels gecorrigeerd.",
+       "Enkel van toepassing bij vermoeden van stress of paniek."
+      ]
+     },
+     {
+      "t": "Afleiden",
+      "n": [
+       "Laat de persoon praten, zingen of meedoen met rustige bewegingen."
+      ]
+     },
+     {
+      "t": "Contacteer de huisarts of dichtstbijzijnde spoedgevallen als:",
+      "n": [
+       "Pijn op de borst",
+       "Ernstige kortademigheid",
+       "Vermoeden van hart-/longprobleem"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l11",
+    "titel": "Hypoglycemie (lage bloedsuiker)",
+    "tekens": [
+     "Trillen of beven.",
+     "Zweten.",
+     "Hartkloppingen.",
+     "Honger.",
+     "Angstig of prikkelbaar voelen.",
+     "Hoofdpijn.",
+     "Duizeligheid.",
+     "Moeite met concentreren.",
+     "Verwardheid of slaperigheid.",
+     "Wazig zien.",
+     "Spraakproblemen.",
+     "Soms bewustzijnsverlies of schokken."
+    ],
+    "stappen": [
+     {
+      "t": "Persoon is bij bewustzijn:",
+      "n": [
+       "Geef snelle suikers: Bijvoorbeeld 3-4 glucose-tabletten, een glas (100-150 ml) vruchtensap, frisdrank (niet light), of suikerklontjes.",
+       "Daarna iets eten met langzame koolhydraten (bijv. boterham) om de bloedsuiker stabiel te houden."
+      ]
+     },
+     {
+      "t": "Persoon is buiten bewustzijn of kan niet slikken:",
+      "n": [
+       "Bel de noodcentrale 112.",
+       "Als er een glucagoninjectie beschikbaar is, kan deze door iemand toegediend worden (bij mensen met diabetes soms aanwezig).",
+       "Geen nooit iets via de mond (Risico op verslikking)."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l12",
+    "titel": "Allergische reactie",
+    "tekens": [
+     "Jeukende huiduitslag.",
+     "Zwelling van huid of lippen.",
+     "Niezen, loopneus, tranende ogen.",
+     "Hoesten of lichte benauwdheid.",
+     "Moeite met ademhalen, piepende ademhaling.",
+     "Zwelling van keel, tong, of gezicht.",
+     "Ernstige duizeligheid of flauwvallen.",
+     "Snelle hartslag.",
+     "Misselijkheid, braken, diarree.",
+     "Bewustzijnsverlies."
+    ],
+    "stappen": [
+     {
+      "t": "Bij milde klachten:",
+      "n": [
+       "Vermijd het allergeen.",
+       "Bij wespensteek kan ijsapplicatie en pijnstilling toegepast worden",
+       "Gebruik van antihistaminica (bv. Cetirizine of Zyrtec)."
+      ]
+     },
+     {
+      "t": "Bij ernstige reactie (anafylaxie):",
+      "n": [
+       "Bel de noodcentrale 112.",
+       "Gebruik de adrenaline-auto-injector (EpiPen) als aanwezig.",
+       "Leg de persoon plat, met benen omhoog (tenzij ademhalen moeilijk is).",
+       "Blijf bij de persoon en houd de luchtweg vrij.",
+       "Bij bewusteloosheid, controleer ademhaling en start reanimatie indien nodig."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l13",
+    "titel": "Distorsies (verstuikingen)",
+    "tekens": [
+     "Pijn rond het gewricht (direct na het incident)",
+     "Zwelling (ontstaat vaak binnen enkele uren)",
+     "Blauwe verkleuring door bloeduitstorting",
+     "Beperkte beweeglijkheid",
+     "Gevoeligheid bij aanraken",
+     "Soms een “knap” of scheurend gevoel op het moment van het letsel"
+    ],
+    "stappen": [
+     {
+      "t": "Bij een milde tot matige distorsie:",
+      "n": []
+     },
+     {
+      "t": "R.I.C.E.-methode (eerste 48 uur):",
+      "n": [
+       "Rest – rust, belast het gewricht niet",
+       "Ice – 15–20 minuten koelen, meerdere keren per dag",
+       "Compression – drukverband aanleggen om zwelling te beperken",
+       "Elevation – gewricht hoog houden om zwelling tegen te gaan"
+      ]
+     },
+     {
+      "t": "Pijnstilling – paracetamol of, indien geschikt, ibuprofen.",
+      "n": []
+     },
+     {
+      "t": "Mobiliseren – na de eerste uren voorzichtig bewegen om stijfheid te voorkomen (niet forceren).",
+      "n": [
+       "Bij een ernstige distorsie:",
+       "Mogelijk is er sprake van scheuren van ligamenten of breuk. Daarom kan het noodzakelijk zijn om het",
+       "te laten onderzoeken door een huisarts of bij dichtstbijzijnde spoedgevallen",
+       "Soms is fysio- of kinétherapie nodig voor herstel."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l14",
+    "titel": "Schaaf en snijwonden",
+    "tekens": [
+     "Bloedverlies (licht tot hevig, afhankelijk van diepte en locatie)",
+     "Randen van de wond zijn scherp afgesneden",
+     "Pijn en gevoeligheid",
+     "Soms zichtbaar onderhuids weefsel bij diepe wonden",
+     "Rood, rauw oppervlak met kleine bloed- of vochtpuntjes",
+     "Matig bloedverlies, vaak meer wondvocht dan bloed",
+     "Pijn (vaak branderig)",
+     "Mogelijk vuil of zand in de wond"
+    ],
+    "stappen": [
+     {
+      "t": "Denk aan eigen veiligheid en handhygiene",
+      "n": [
+       "Handen wassen of wegwerphandschoenen gebruiken"
+      ]
+     },
+     {
+      "t": "Bloeding stelpen:",
+      "n": [
+       "Bij snijwonden: druk uitoefenen met een schoon verband of doek",
+       "Bij schaafwonden: meestal stopt het bloeden vanzelf"
+      ]
+     },
+     {
+      "t": "Wond schoonmaken:",
+      "n": [
+       "Spoel met lauw stromend water",
+       "Bij schaafwonden: verwijder zichtbaar vuil voorzichtig met pincet of schoon gaasje"
+      ]
+     },
+     {
+      "t": "Desinfecteren: wond ontsmetten met bijvoorbeeld jodium of chloorhexidine",
+      "n": [
+       "Wees bedacht op allergiën"
+      ]
+     },
+     {
+      "t": "Afdekken:",
+      "n": [
+       "Schaafwonden: Voorkeur gebruik van Flaminal Hydro + Jelonet vetverband + Kompress en fixatiemateriaal (windel of plakverband).",
+       "Snijwonden: Afhankelijk van grootte, diepte en plaats",
+       "Zeer kleine snijwonden: gebruik van steristrips en afdekken",
+       "Grote en diepe snijwonden: raadpleeg arts of dichtstbijzijnde spoedgevallendienst. Wonde dient binnen 6 uren na ongeval gesloten te worden.",
+       "Snijwonden op gewrichten: raadpleeg arts of dichtstbijzijnde spoedgevallendienst gezien risico op herval"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l15",
+    "titel": "Spierkrampen",
+    "tekens": [
+     "Plotselinge, scherpe pijn in de spier",
+     "Verharding of voelbare knoop in de spier",
+     "Bewegingsbeperking: spier is tijdelijk niet te gebruiken",
+     "Duurt vaak enkele seconden tot minuten",
+     "Soms lichte spierpijn of stijfheid erna"
+    ],
+    "stappen": [
+     {
+      "t": "Stop activiteit en laat de getroffen spier ontspannen.",
+      "n": []
+     },
+     {
+      "t": "Voorzichtig rekken:",
+      "n": [
+       "Bij kuitkramp: trek de tenen rustig richting scheenbeen terwijl de knie gestrekt blijft.",
+       "Bij hamstringkramp: strek het been terwijl je rechtop zit of ligt."
+      ]
+     },
+     {
+      "t": "Licht masseren van de spier.",
+      "n": []
+     },
+     {
+      "t": "Warmte (warm bad, kruik) om de spier te ontspannen.",
+      "n": []
+     },
+     {
+      "t": "Voorkom deze klachten",
+      "n": [
+       "Goed hydrateren (water en eventueel elektrolyten aanvullen)",
+       "Opwarmen en rekken voor en na inspanning.",
+       "Geleidelijke trainingsopbouw.",
+       "Voldoende mineralen via voeding (bananen, noten, groenten, zuivel)."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l16",
+    "titel": "Spierscheur en verrekking",
+    "tekens": [
+     "Geleidelijk opkomende of plots lichte pijn",
+     "Stijfheid of spanning in de spier",
+     "Beperkte kracht, maar nog wel bruikbaar",
+     "Vaak geen zichtbare blauwe plek",
+     "Plots scherpe, stekende pijn tijdens activiteit",
+     "Gevoel alsof er “iets knapt”",
+     "Zwelling en soms blauwe verkleuring na enkele uren",
+     "Pijn bij aanraken of bewegen",
+     "Soms voelbare deuk in de spier bij grotere scheuren",
+     "Moeite of onmogelijkheid om de spier te gebruiken"
+    ],
+    "stappen": [
+     {
+      "t": "R.I.C.E.-methode (eerste 48 uren):",
+      "n": [
+       "Rest – rust, stop activiteit direct",
+       "Ice – 15–20 minuten koelen, meerdere keren per dag",
+       "Compression – drukverband aanleggen om zwelling te beperken",
+       "Elevation – spier hoog leggen om zwelling te beperken"
+      ]
+     },
+     {
+      "t": "Na R.I.C.E.-methode:",
+      "n": [
+       "Voorzichtig bewegen om stijfheid te voorkomen (niet forceren)",
+       "Lichte rekoefeningen als pijn het toelaat",
+       "Eventueel fysiotherapie bij matige/ernstige scheur"
+      ]
+     },
+     {
+      "t": "Bij ernstige spierscheur:",
+      "n": [
+       "Raadpleeg (huisarts) die het letsel onderzoekt en eventueel bijkomende onderzoeken kan laten plannen om een gerichte therapie op te stellen.",
+       "Mogelijk langere immobilisatie of revalidatie"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l17",
+    "titel": "Peesruptuur",
+    "tekens": [
+     "Plots scherpe, hevige pijn",
+     "Gevoel dat er iets \"knapt\"",
+     "Onvermogen om de spier/peesfunctie uit te voeren",
+     "Voorbeeld: bij achillespeesruptuur kun je niet op tenen staan",
+     "Zwelling en blauwe verkleuring binnen enkele uren",
+     "Soms voelbare of zichtbare kuil in het verloop van de pees",
+     "Direct krachtverlies",
+     "Acute pijn maar soms nog gedeeltelijke functie",
+     "Zwelling en drukpijn",
+     "Minder kracht en stabiliteit",
+     "Mogelijk lichte blauwe verkleuring"
+    ],
+    "stappen": [
+     {
+      "t": "R.I.C.E.-methode (eerste 48 uren):",
+      "n": [
+       "Rest – rust, stop activiteit direct",
+       "Ice – 15–20 minuten koelen, meerdere keren per dag",
+       "Compression – drukverband aanleggen om zwelling te beperken",
+       "Elevation – spier hoog leggen om zwelling te beperken"
+      ]
+     },
+     {
+      "t": "Raadpleeg steeds een huisarts of dichtstbijzijnde spoedgevallendienst bij vermoeden van volledige of",
+      "n": [
+       "gedeeltelijke peesruptuur",
+       "Volledige ruptuur: vaak chirurgische ingreep + revalidatie",
+       "Gedeeltelijke ruptuur: soms rust, immobilisatie en fysiotherapie",
+       "Revalidatie duurt vaak weken tot maanden en richt zich op mobiliteit, kracht en peesherstel"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "l18",
+    "titel": "Zonneslag (hitteberoerte)",
+    "tekens": [
+     "Hevige hoofdpijn",
+     "Duizeligheid of licht gevoel in het hoofd",
+     "Misselijkheid en braken",
+     "Rode, warme huid (droog of bezweet)",
+     "Versnelde hartslag en ademhaling",
+     "Verwardheid, sufheid of bewustzijnsverlies",
+     "Coördinatieverlies",
+     "Stuipen (convulsies)",
+     "Huid kan droog worden door uitblijven van zweten",
+     "Lichaamstemperatuur > 40°C"
+    ],
+    "stappen": [
+     {
+      "t": "Verplaats slachtoffer naar koele, schaduwrijke plek",
+      "n": []
+     },
+     {
+      "t": "Kleding losmaken en ontkleden om warmte kwijt te raken",
+      "n": []
+     },
+     {
+      "t": "Actief koelen:",
+      "n": [
+       "Koele (niet ijskoude) natte doeken op hoofd, oksels, liezen",
+       "Ventileren met waaier of wind",
+       "Paracetemol heeft geen effect"
+      ]
+     },
+     {
+      "t": "Vochtaanvulling",
+      "n": [
+       "Indien persoon bij bewustzijn is, kleine slokjes water geven",
+       "Geen grote hoeveelheden vocht toe dienen"
+      ]
+     },
+     {
+      "t": "Plat neerleggen",
+      "n": [
+       "Benen in hoogstand om betere doorbloeding te verkrijgen"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "afspraken": [
+  {
+   "id": "trainingen",
+   "t": "Trainingen",
+   "items": [
+    [
+     "Voorbereiding",
+     "Altijd een schriftelijke of digitale voorbereiding, in ProSoccerData (PSD). Zet het terrein vooraf klaar en denk na over de organisatie, zodat je geen potjes moet verplaatsen."
+    ],
+    [
+     "Passen in de opleidingsvisie",
+     "Check of je training binnen de opleidingsvisie past, alles met bal is en aansluit bij het maandthema."
+    ],
+    [
+     "Leeromgeving",
+     "Wedstrijdgerichte oefenvormen met druk van een tegenstander en omschakelmomenten. Een duidelijk trainingsthema, minstens 1 training per week binnen het maandthema. Coach positief en themagericht."
+    ],
+    [
+     "Oefeningen",
+     "Altijd met bal, geen lange wachtrijen, links én rechts. Bij onder- en middenbouw mogen coördinatieoefeningen zonder bal. Bij bovenbouw conditionele prikkels met bal of als estafette, geen duurlopen zonder bal."
+    ],
+    [
+     "Omgang met spelers",
+     "Zorg voor interactie, stimuleer denken, zelfreflectie en initiatief, en geef duidelijke, gerichte instructies. Aandacht voor fun en spelplezier."
+    ],
+    [
+     "Veld en materiaal",
+     "Train op het toegewezen veld. Berg materiaal netjes op in of naast de chalet of in de garage. Elke ploeg heeft een sleutel. Laatste op de club: kleedkamers sluiten en lichten uit (kleedkamer en veld). Geen sleutel? Vraag toegang via de sporthal."
+    ]
+   ]
+  },
+  {
+   "id": "wedstrijden",
+   "t": "Wedstrijden",
+   "items": [
+    [
+     "Samenkomst",
+     "U6–U7: 30 min vooraf. U8–U9: 45 min vooraf. U10–U17: 1 uur vooraf."
+    ],
+    [
+     "Opwarming",
+     "Een trainingsmoment: tot en met U13 enkel met bal, gekoppeld aan het maandthema. Standaardvormen zijn voorzien."
+    ],
+    [
+     "Voorbereiding en analyse",
+     "Wedstrijdvoorbereiding digitaal via PSD, visueel voor de spelers (print of tablet). Maak achteraf een wedstrijdanalyse via PSD."
+    ],
+    [
+     "Bespreking en coaching",
+     "Interactie met de spelers, link met de voorbije trainingen, visuele hulpmiddelen (bord, iPad, PSD), opbouwend en positief, binnen de lijn van het opleidingsplan."
+    ],
+    [
+     "Veld klaarzetten",
+     "Tot en met U13 zetten trainer, afgevaardigden of ouders het veld klaar."
+    ],
+    [
+     "Orde en netheid",
+     "Laat kleedkamers netjes achter, thuis én op verplaatsing. Afval in de vuilbak."
+    ],
+    [
+     "Truitjes",
+     "Wassen door trainer, afgevaardigde of ouder. Budget €150 per ploeg. Geef zo snel mogelijk aan Niels door wie wast. Reservesets liggen vooraan in de kantine."
+    ]
+   ]
+  },
+  {
+   "id": "terreinen",
+   "t": "Terreinen",
+   "items": [
+    [
+     "Eigen veld",
+     "Iedereen traint en speelt op het veld dat de club aanduidt. Enkel de terreinverantwoordelijke en Niels De Ceuster kunnen dat aanpassen."
+    ],
+    [
+     "Afgelast of verzet",
+     "Meld het zo snel mogelijk aan Niels, zodat iemand anders het terrein kan gebruiken."
+    ],
+    [
+     "Oefeningen zonder bal",
+     "Opwarming en loopoefeningen gebeuren naast de terreinen."
+    ],
+    [
+     "Afwerken",
+     "Varieer de plaats waar je op doel afwerkt en verplaats af en toe kegel of dummy."
+    ],
+    [
+     "A-veld",
+     "Speel je op het A-veld, dan warm je op op het C-veld en blijf je daar tot de wedstrijd begint. Niet afwerken op de doelen van het A-veld."
+    ],
+    [
+     "B-veld en duiveltjesveld",
+     "Niet trainen, tenzij Niels of de terreinverantwoordelijke het toestaat."
+    ],
+    [
+     "Veel regen",
+     "Spaar de terreinen en gebruik je gezond verstand. Op het C-veld worden ook wedstrijden gespeeld."
+    ]
+   ]
+  },
+  {
+   "id": "vergoeding",
+   "t": "Vergoeding en registratie",
+   "items": [
+    [
+     "Uitbetaling",
+     "Om de 2 maanden, van augustus tot en met mei, per prestatie of aanwezigheid."
+    ],
+    [
+     "Aanwezigheden",
+     "Vul trainingen, wedstrijden en activiteiten in via PSD. Niet ingegeven = geen geregistreerde prestatie = geen vergoeding."
+    ]
+   ]
+  },
+  {
+   "id": "seizoen",
+   "t": "Start van het seizoen",
+   "items": [
+    [
+     "Standaardmail",
+     "Pas de standaardmail in PSD aan voor je ploeg en verstuur ze uiterlijk eind juni naar alle spelers en ouders, met de juiste trainingsmomenten."
+    ],
+    [
+     "Beschikbaarheid",
+     "Verzamel tijdig info over afwezigheden en pols naar beschikbaarheid voor weekendtornooien."
+    ]
+   ]
+  }
+ ],
+ "woorden": {
+  "intro": "De woorden die je jongste spelers eerst leren, komen terug in de oudere categorieën. Hou ze dus bij.",
+  "groepen": [
+   {
+    "fase": "B+",
+    "type": "Individueel Bijsturen",
+    "cats": [
+     {
+      "cat": "U6-U7",
+      "w": [
+       [
+        "Aannemen",
+        "De bal aannemen en onder controle brengen. Er is geen direct gevaar om de bal te verliezen"
+       ],
+       [
+        "Actie",
+        "De speler zoekt zijn tegenstander op en probeert deze uit te schakelen. Nadien maakt hij de keuze om een voorzet te trappen of een doelpoging te wagen."
+       ],
+       [
+        "Alleen – Tijd",
+        "De speler staat vrij en kan de bal controleren en zelf beslissen hoe hij wil verder spelen. Er is geen druk op de speler."
+       ],
+       [
+        "Dribbel – Leiden",
+        "De speler met de bal dribbelt in de vrije ruimte en maakt progressie op het veld."
+       ],
+       [
+        "Lichaam",
+        "Je lichaam tussen de bal en de tegenstander brengen zodat deze niet aan de bal kan. Eventueel voorafgaand de tegenstander een lichte schouderduw te geven."
+       ]
+      ]
+     },
+     {
+      "cat": "U8-U9",
+      "w": [
+       [
+        "Aanbieden – Steunen",
+        "Speler moet bewust uit de dekking van de tegenstander komen en aanspeelbaar zijn voor zijn medespeler door op een juiste manier naar de bal toe te bewegen"
+       ],
+       [
+        "Achterlijn Halen",
+        "De balbezittende speler gaat naar de achterlijn en geeft een voorzet naar 1st, 2de paal of 16m"
+       ],
+       [
+        "Bijhouden",
+        "De balbezitter moet de bal bijhouden, afschermen en wachten op steun"
+       ],
+       [
+        "Controle",
+        "De bal aannemen (opengedraaid staan, verste voet, georiënteerde controle)"
+       ],
+       [
+        "Draai Door",
+        "De aangespeelde speler moet de bal zo aan- en meenemen dat hij een groot gedeelte van het veld overziet en ook de pass naar zo veel mogelijk richtingen kan geven. De vrije ruimte opzoeken d.m.v. dribbel of pass."
+       ],
+       [
+        "Kaatsen",
+        "De bal direct terugspelen naar de speler (of andere speler) die jou de bal aanspeelt. Juiste balsnelheid en richting, over de grond en op het goede been"
+       ],
+       [
+        "Rug",
+        "De speler moet opletten want er komt iemand in zijn rug"
+       ],
+       [
+        "Scherm Af",
+        "Je lichaam tussen de bal en de tegenstander brengen. De tegenstander kan dan niet bij de bal."
+       ],
+       [
+        "Speel",
+        "De bal direct naar een vrijstaande medespeler spelen als die er om vraagt."
+       ],
+       [
+        "Vooractie",
+        "De speler maakt een vooractie om ruimte voor zichzelf te maken en vrij te komen."
+       ],
+       [
+        "Verste Voet",
+        "De speler dient aangespeeld te worden in verste voet. Zo kan deze sneller doordraaien of passen."
+       ]
+      ]
+     },
+     {
+      "cat": "U10-U13",
+      "w": [
+       [
+        "Afhaken",
+        "De speler komt naar de bal toe, de tegenstander heeft dan geen kans om de bal te onderscheppen."
+       ],
+       [
+        "Buitenom",
+        "Achter de rug van de balbezittende medespeler om, de ruimte in sprinten die aan de buitenkant vrij is."
+       ],
+       [
+        "Diep",
+        "Speler loopt de ruimte in richting doel van de tegenstander en wil dat de bal voor hem uitgespeeld wordt"
+       ],
+       [
+        "Haal Uit",
+        "De speler moet leren achteruit spelen en de bal uit de gevaarlijke zone halen."
+       ],
+       [
+        "Steunen",
+        "De betrokken speler moet achter de medespeler komen en hem steunen, zeker wanneer deze in moeilijkheden zit."
+       ],
+       [
+        "Verander",
+        "Verander het spel van de ene zijde naar de andere. (flankverandering)"
+       ],
+       [
+        "Voet",
+        "Speler vraagt om de bal in de voet aangespeeld te krijgen."
+       ],
+       [
+        "Vrijlopen",
+        "Zoek de vrije ruimte (= plaats waar noch een tegenspeler, noch een medespeler staat. Laat je horen als je vrij staat. Probeer bij het vrij lopen steeds correct ingedraaid te staan zodat je maximaal zicht houdt op het speelveld."
+       ],
+       [
+        "Zakken",
+        "De betrokken speler dient te zakken om de verdedigende taak over te nemen van een medespeler die ingeschoven is."
+       ]
+      ]
+     },
+     {
+      "cat": "U15-U21",
+      "w": [
+       [
+        "Buitenspel",
+        "Opheffen van buitenspel"
+       ],
+       [
+        "Cross",
+        "De speler dient van richting te veranderen met een crosspas."
+       ],
+       [
+        "DOORDEKKEN (offensive marking)",
+        "Doordekken op spits die uit blok komt."
+       ],
+       [
+        "Inside",
+        "De speler in de halfvrije ruimte dient aangespeeld te worden."
+       ],
+       [
+        "Outside",
+        "De speler op de buitenzone dient aangespeeld te worden."
+       ],
+       [
+        "Verticaal",
+        "Verticaal inspelen. 2e lijn diep aanspelen."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "fase": "B+",
+    "type": "Collectief Bijsturen",
+    "cats": [
+     {
+      "cat": "U6-U7",
+      "w": [
+       [
+        "Breed – Openen",
+        "De spelers dienen ruimte te creëren door de onderlinge afstanden zo groot mogelijk te maken. Het speelveld zo groot / breed mogelijk te maken."
+       ],
+       [
+        "Omschakelen",
+        "Het SNEL veranderen van de voetbalbedoeling van verdedigen naar aanvallen bij veroveren van de bal."
+       ],
+       [
+        "Opschuiven",
+        "Als de bal naar voor wordt gespeeld, dient de verdediging naar voor te schuiven en naar de bal toe (wordt bevolen door de doelman of een centrale verdediger)."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "fase": "B-",
+    "type": "Individueel Bijsturen",
+    "cats": [
+     {
+      "cat": "U6-U7",
+      "w": [
+       [
+        "DEKKEN (kort)",
+        "Je dichter bij je directe tegenstander opstellen (in de 16m). Als de bal in zijn richting gespeeld wordt, heb jij een grote kans om deze te onderscheppen."
+       ],
+       [
+        "Duel",
+        "Speler dient in de duel te gaan om de bal te heroveren."
+       ],
+       [
+        "Druk",
+        "De dichtstbijzijnde speler valt de balbezitter aan."
+       ]
+      ]
+     },
+     {
+      "cat": "U8-U9",
+      "w": [
+       [
+        "Positie",
+        "De betrokken speler loopt niet in zijn positie en dient zich onmiddellijk te corrigeren."
+       ],
+       [
+        "Remmend Wijken - Niet Happen",
+        "Duel met tegenstander niet aangaan. Tegenstander voor je houden en opvangen. Tegenstander proberen naar de buitenkant te drijven, weg van doel."
+       ]
+      ]
+     },
+     {
+      "cat": "U10-U13",
+      "w": [
+       [
+        "Rugdekking",
+        "Geef rugdekking aan dichtsbijzijnde speler die in duel gaat en maak de afstand klein genoeg waardoor je speler aan de bal snel onder druk kan zetten wanneer die je medespeler uitgeschakeld heeft."
+       ],
+       [
+        "Voorzet Blokken",
+        "Speler tracht door een goede opstelling te verhinderen dat de bal vanaf de flank of de achterlijn voor doel gebracht wordt."
+       ],
+       [
+        "Zakken",
+        "De betrokken speler dient verdedigende positie in blok terug in te nemen."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "fase": "B-",
+    "type": "Collectief Bijsturen",
+    "cats": [
+     {
+      "cat": "U6-U7",
+      "w": [
+       [
+        "Druk Zetten – Pressing",
+        "Elke speler zoekt zijn eigen of dichtstbijzijnde tegenstander op zodat deze geen mogelijkheid heeft om de bal te spelen of te ontvangen. Man met bal aanpakken (niet happen) als die in je zone komt. Tegenstanders die aangespeeld kunnen worden kort dekken. Druk zetten na teken of na loopactie van bv speler 9 naar de tegenspeler in balbezit."
+       ],
+       [
+        "Omschakelen",
+        "Het SNEL veranderen van de voetbalbedoeling van aanvallen naar verdedigen bij verlies van de bal."
+       ]
+      ]
+     },
+     {
+      "cat": "U8-U9",
+      "w": [
+       [
+        "Positie",
+        "Iedere speler dient onmiddellijk in positie te komen."
+       ]
+      ]
+     },
+     {
+      "cat": "U10-U13",
+      "w": [
+       [
+        "Kantelen – Knijpen",
+        "De tegenstander een bepaalde richting in dwingen door met het hele team in blok naar de bal te schuiven. Rugdekking geven naar de kant waar de tegenstander balbezit heeft. Spelers moeten de onderlinge afstanden verkleinen."
+       ],
+       [
+        "Opschuiven",
+        "Als de bal naar voor wordt gespeeld, dient de verdediging naar voor te schuiven. Wordt bevolen door de doelman of centrale verdediger."
+       ]
+      ]
+     },
+     {
+      "cat": "U15-U21",
+      "w": [
+       [
+        "HOOG BLOK (hoge pressing)",
+        "Een hoog blok zetten om tegenstander het uitvoetballen te beletten."
+       ],
+       [
+        "Laag Blok",
+        "Een laag blok zetten om aanval op te vangen."
+       ],
+       [
+        "Midden Blok",
+        "Blok opstellen in de middelste zone om tegenstander op te vangen."
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "periodisering": {
+  "bron": "Weekplanning U9 van OG Vorselaar. Een aanbeveling, geen verplichting: kies gerust een ander thema als je ploeg dat nodig heeft.",
+  "maanden": {
+   "8": [
+    "Balbezit",
+    [
+     "Openen: breed",
+     "Openen: diep",
+     "Aanspeelbaar opstellen",
+     "Juiste keuze: dribbelen of passen",
+     "Korte opbouwpas"
+    ]
+   ],
+   "9": [
+    "Balverlies",
+    []
+   ],
+   "10": [
+    "Balbezit",
+    [
+     "Juiste keuze: dribbelen of passen",
+     "Aanspeelbaar opstellen",
+     "Verplaatsen om aanspeelbaar te worden"
+    ]
+   ],
+   "11": [
+    "Balverlies",
+    [
+     "Positieve pressing op de baldrager",
+     "Negatieve pressing op de baldrager"
+    ]
+   ],
+   "12": [
+    "Omschakeling",
+    [
+     "Van balbezit naar balverlies en omgekeerd",
+     "Juiste keuze maken voor de opbouwpas"
+    ]
+   ],
+   "1": [
+    "Balbezit",
+    [
+     "Openen: breed",
+     "Openen: diep",
+     "Aanspeelbaar opstellen",
+     "Juiste keuze: dribbelen of passen",
+     "Korte opbouwpas",
+     "Verplaatsen om aanspeelbaar te worden"
+    ]
+   ],
+   "2": [
+    "Balverlies",
+    []
+   ],
+   "3": [
+    "Balbezit",
+    [
+     "Juiste keuze: dribbelen of passen",
+     "Aanspeelbaar opstellen",
+     "Verplaatsen om aanspeelbaar te worden"
+    ]
+   ],
+   "4": [
+    "Balverlies",
+    [
+     "Positieve pressing op de baldrager",
+     "Negatieve pressing op de baldrager"
+    ]
+   ]
+  }
+ },
+ "ouderMail": {
+  "contacten": [
+   "TVJO (technisch verantwoordelijke jeugdopleiding): Kenny Van de Vel – tvjo@ogvorselaar.be",
+   "AVJO (algemeen verantwoordelijke jeugdopleiding): Niels De Ceuster – niels@ogvorselaar.be",
+   "GC, ICT en administratie (o.a. inschrijvingen): Marc Van den Eynden – ogvgc@ogvorselaar.be",
+   "API (aanspreekpunt integriteit): Nic Weuts",
+   "Kinesist (niet-acute blessures): Yentl Govaerts – 0486 15 85 08, aanwezig op dinsdagavond op de club. Afspraak verplicht en minstens één dag op voorhand, enkel voor clubleden."
+  ]
+ }
+}

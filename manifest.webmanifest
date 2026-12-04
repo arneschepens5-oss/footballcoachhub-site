@@ -1,0 +1,29 @@
+{
+  "name": "FootballCoachHub",
+  "short_name": "FootballCoachHub",
+  "description": "Het trainersplatform voor jeugdvoetbalclubs: ploegen, trainingen, wedstrijden en evaluaties op één plek.",
+  "lang": "nl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EEF2F7",
+  "theme_color": "#EEF2F7",
+  "icons": [
+    {
+      "src": "icons/icon-192.png?v=2",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png?v=2",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-512.png?v=2",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

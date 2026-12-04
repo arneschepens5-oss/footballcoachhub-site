@@ -1,0 +1,4 @@
+-- v67: fysieke testen vergelijken over de hele club (enkel trainers en beheerders van de club)
+-- fit_compare_list(): spelers van de club met testresultaten (id, naam, ploeg, geboortejaar, aantal)
+-- fit_compare(ids uuid[]): resultaten van maximaal 8 spelers van de eigen club
+-- Toegepast op 29/11/2026 via migratie v67_fit_compare.

@@ -1,0 +1,4 @@
+-- v65 (toegepast 28/11/2026): berichten v2.
+-- parent_messages: from_trainer, author, parent_read_at (trainer antwoordt in de app; ouder ziet het gesprek in parent_view.gesprek, v19)
+-- message_reads + parent_seen(tok, ids): wie las een aankondiging
+-- triggers op messages en parent_messages -> notify {kind:"msg"}: meteen een pushmelding
