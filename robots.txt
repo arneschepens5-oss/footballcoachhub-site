@@ -26,5 +26,6 @@ Disallow: /app/
 Disallow: /handleiding/
 Disallow: /supabase/
 Disallow: /test/
+Allow: /.well-known/security.txt
 
 Sitemap: https://trainers.footballcoachhub.be/sitemap.xml
