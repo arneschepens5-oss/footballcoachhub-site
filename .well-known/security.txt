@@ -1,0 +1,4 @@
+Contact: mailto:arneschepens5@gmail.com
+Expires: 2027-12-10T00:00:00.000Z
+Preferred-Languages: nl, en
+Canonical: https://trainers.footballcoachhub.be/.well-known/security.txt
