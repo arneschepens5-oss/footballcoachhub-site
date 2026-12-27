@@ -1,0 +1,4 @@
+studio/_t_*
+dist/
+tools/node_modules
+__pycache__/
